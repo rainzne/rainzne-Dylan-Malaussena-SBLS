@@ -19,6 +19,8 @@ This project implements a complete CP model to find Spatially Balanced Latin Squ
 git clone https://github.com/[your-username]/Dylan_Malaussena_SBLS.git
 cd Dylan_Malaussena_SBLS
 ```
+(or download the Zip and extract the repository)
+"rainzne-Dylan-Malaussena-SBLS-main" and do the following instructions
 
 2. Build the project:
 ```bash
