@@ -29,17 +29,17 @@ mvn clean compile
 
 ### Run the benchmark (tests n=1 to n=6):
 ```bash
-mvn exec:java -Dexec.mainClass="org.example.Main"
+mvn exec:java "-Dexec.mainClass=org.example.Main"
 ```
 
 ### Save results to file:
 ```bash
-mvn exec:java -Dexec.mainClass="org.example.Main" > results.txt
+mvn exec:java "-Dexec.mainClass=org.example.Main" > results.txt
 ```
 ## References
 
 - Choco Solver: https://choco-solver.org/
-- Report: See `report.pdf` for detailed analysis
+- Report: See `Rapport-Dylan-Malaussena-SBLS.pdf` for detailed analysis
 
 ## Author
 
